@@ -5,9 +5,9 @@ on:
     # 5:00 PM Eastern Time (Tuesday through Saturday)
     - cron: '0 17 * * 2-6'
       timezone: 'America/New_York'
-    # 10:00 PM Eastern Time (Tuesday through Saturday)
-    - cron: '0 22 * * 2-6'
-      timezone: 'America/New_York'
+    # # 10:00 PM Eastern Time (Tuesday through Saturday)
+    # - cron: '0 22 * * 2-6'
+    #   timezone: 'America/New_York'
   push:
     branches:
       - main
