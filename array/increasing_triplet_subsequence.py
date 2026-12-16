@@ -29,8 +29,17 @@ from typing import List
 
 
 def increasingTriplet(nums: List[int]) -> bool:
-    # TODO: Implement your solution here
-    pass
+    first = second = float("inf")
+
+    for num in nums:
+        if num <= first:
+            first = num
+        elif num <= second:
+            second = num
+        else:
+            return True
+
+    return False
 
 
 if __name__ == "__main__":
